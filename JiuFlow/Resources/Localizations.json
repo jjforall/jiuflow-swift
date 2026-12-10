@@ -4705,5 +4705,77 @@
   },
   "バック": {"en":"Back","pt":"Costas"},
   "続きから見る": {"en":"Continue Watching","pt":"Continuar Assistindo"},
-  "全画面で再生": {"en":"Play Fullscreen","pt":"Tela Cheia"}
+  "全画面で再生": {"en":"Play Fullscreen","pt":"Tela Cheia"},
+  "このユーザーの投稿と返信が表示されなくなります。コミュニティ画面の右上メニューからいつでも解除できます。": {
+    "en": "You will no longer see this user's posts and replies. You can unblock anytime from the menu at the top right of Community.",
+    "pt": "Você não verá mais as publicações e respostas deste usuário. Você pode desbloquear a qualquer momento no menu no canto superior direito da Comunidade."
+  },
+  "このユーザーをブロック": {
+    "en": "Block this user",
+    "pt": "Bloquear este usuário"
+  },
+  "このユーザーをブロックしますか？": {
+    "en": "Block this user?",
+    "pt": "Bloquear este usuário?"
+  },
+  "スパム・宣伝": {
+    "en": "Spam or advertising",
+    "pt": "Spam ou propaganda"
+  },
+  "ブロック": {
+    "en": "Block",
+    "pt": "Bloquear"
+  },
+  "ブロックをすべて解除（%ld人）": {
+    "en": "Unblock all (%ld)",
+    "pt": "Desbloquear todos (%ld)"
+  },
+  "ブロック中のユーザー": {
+    "en": "Blocked users",
+    "pt": "Usuários bloqueados"
+  },
+  "不適切な内容": {
+    "en": "Inappropriate content",
+    "pt": "Conteúdo impróprio"
+  },
+  "利用規約を読む": {
+    "en": "Read the Terms of Use",
+    "pt": "Ler os Termos de Uso"
+  },
+  "投稿すると利用規約に同意したことになります。誹謗中傷・差別・性的な内容・宣伝などの不適切な投稿は禁止です。違反した投稿は通報により運営が削除し、投稿者は利用停止になることがあります。": {
+    "en": "By posting you agree to the Terms of Use. Abuse, harassment, discrimination, sexual content, advertising and other objectionable posts are not allowed. Reported violations are removed by our team, and the poster may be suspended.",
+    "pt": "Ao publicar, você concorda com os Termos de Uso. Ofensas, assédio, discriminação, conteúdo sexual, propaganda e outras publicações impróprias não são permitidas. Violações denunciadas são removidas pela equipe e o autor pode ser suspenso."
+  },
+  "投稿のメニュー": {
+    "en": "Post menu",
+    "pt": "Menu da publicação"
+  },
+  "誹謗中傷・嫌がらせ": {
+    "en": "Abuse or harassment",
+    "pt": "Ofensa ou assédio"
+  },
+  "返信 %ld件": {
+    "en": "%ld replies",
+    "pt": "%ld respostas"
+  },
+  "通報": {
+    "en": "Report",
+    "pt": "Denúncia"
+  },
+  "通報する": {
+    "en": "Report",
+    "pt": "Denunciar"
+  },
+  "通報の理由を選んでください": {
+    "en": "Why are you reporting this?",
+    "pt": "Por que você está denunciando?"
+  },
+  "通報を受け付けました。運営が24時間以内に確認し、規約違反の投稿は削除します。": {
+    "en": "Thanks, we received your report. Our team reviews reports within 24 hours and removes posts that break the rules.",
+    "pt": "Recebemos sua denúncia. Nossa equipe analisa em até 24 horas e remove publicações que violam as regras."
+  },
+  "通報を送信できませんでした。時間をおいてもう一度お試しください。": {
+    "en": "Couldn't send the report. Please try again later.",
+    "pt": "Não foi possível enviar a denúncia. Tente novamente mais tarde."
+  }
 }

@@ -635,6 +635,7 @@ struct TournamentResultDivision: Codable, Identifiable {
 struct ForumThread: Codable, Identifiable {
     let id: String
     let display_name: String?
+    let author_id: String?
     let category: String?
     let title: String?
     let body: String?
@@ -679,8 +680,9 @@ struct ForumThreadsResponse: Codable {
 
 struct ForumReply: Codable, Identifiable {
     let id: String
-    let thread_id: String
+    let thread_id: String?
     let display_name: String?
+    let author_id: String?
     let body: String
     let created_at: String?
 

@@ -21,6 +21,8 @@ struct JiuFlowApp: App {
                     NavigationStack { SettingsView() }
                 } else if ProcessInfo.processInfo.arguments.contains("--ui-test-subscription-plan") {
                     NavigationStack { SubscriptionView() }
+                } else if ProcessInfo.processInfo.arguments.contains("--ui-test-forum") {
+                    ForumView()
                 } else {
                     ContentView().id(lang.current)
                 }
