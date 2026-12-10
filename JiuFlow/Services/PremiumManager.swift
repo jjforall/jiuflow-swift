@@ -31,7 +31,8 @@ class PremiumManager: ObservableObject {
     var isAdFree: Bool { isPro }
 
     func unlock() {
-        tier = "pro"
+        // Never downgrade a server-granted BLACK BELT tier to PRO.
+        if tier != "blackbelt" { tier = "pro" }
         isPremium = true
         stored = true
     }

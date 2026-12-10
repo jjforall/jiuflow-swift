@@ -19,6 +19,8 @@ struct JiuFlowApp: App {
                 #if DEBUG
                 if ProcessInfo.processInfo.arguments.contains("--ui-test-subscription-settings") {
                     NavigationStack { SettingsView() }
+                } else if ProcessInfo.processInfo.arguments.contains("--ui-test-subscription-plan") {
+                    NavigationStack { SubscriptionView() }
                 } else {
                     ContentView().id(lang.current)
                 }
