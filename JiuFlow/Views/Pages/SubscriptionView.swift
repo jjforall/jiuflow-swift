@@ -23,7 +23,7 @@ struct SubscriptionView: View {
                 .accessibilityIdentifier("subscriptionManagementEntry")
 
                 // 7-day free trial
-                if !store.hasActiveSubscription {
+                if !hasAnySubscription {
                     HStack(spacing: 8) {
                         Image(systemName: "gift.fill")
                             .foregroundStyle(Color.jfGold)
@@ -107,17 +107,42 @@ struct SubscriptionView: View {
 
     // MARK: - Current Plan Card
 
+    /// Apple IAP purchases are only one source of truth. Web (Stripe) subscribers
+    /// are entitled through the server tier synced into PremiumManager, so the
+    /// plan card must reflect both — otherwise paying web members see "フリープラン".
+    private var hasAnySubscription: Bool {
+        store.hasActiveSubscription || premium.isPremium
+    }
+
+    private var isWebOnlySubscriber: Bool {
+        premium.isPremium && !store.hasActiveSubscription
+    }
+
+    private var displayPlanName: String? {
+        if let apple = store.currentPlanName { return apple }
+        guard premium.isPremium else { return nil }
+        return premium.isBlackBelt ? "BLACK BELT" : "PRO"
+    }
+
     private var currentPlanCard: some View {
         VStack(spacing: 8) {
-            Image(systemName: store.hasActiveSubscription ? "checkmark.seal.fill" : "person.crop.circle")
+            Image(systemName: hasAnySubscription ? "checkmark.seal.fill" : "person.crop.circle")
                 .font(.system(size: 36))
-                .foregroundStyle(store.hasActiveSubscription ? .green : Color.jfTextTertiary)
-            Text(store.currentPlanName.map { "プラン: \($0)" } ?? tr("フリープラン"))
+                .foregroundStyle(hasAnySubscription ? .green : Color.jfTextTertiary)
+            Text(displayPlanName.map { "\(tr("プラン")): \($0)" } ?? tr("フリープラン"))
                 .font(.headline)
                 .foregroundStyle(Color.jfTextPrimary)
-            Text(store.hasActiveSubscription ? tr("有効なサブスクリプションがあります") : tr("無料機能のみ利用可能"))
+                .accessibilityIdentifier("currentPlanName")
+            Text(hasAnySubscription ? tr("有効なサブスクリプションがあります") : tr("無料機能のみ利用可能"))
                 .font(.caption)
                 .foregroundStyle(Color.jfTextTertiary)
+            if isWebOnlySubscriber {
+                Text(tr("Web（jiuflow.com）でご契約中です。アプリで追加購入や「購入を復元」の必要はありません。"))
+                    .font(.caption)
+                    .foregroundStyle(Color.jfTextSecondary)
+                    .multilineTextAlignment(.center)
+                    .accessibilityIdentifier("webSubscriptionNote")
+            }
         }
         .frame(maxWidth: .infinity)
         .padding(20)
