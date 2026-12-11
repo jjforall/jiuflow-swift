@@ -57,18 +57,23 @@ final class SmokeTests: XCTestCase {
         XCTAssertTrue(fab.waitForExistence(timeout: 5), "Floating + (quickLogFab) must exist")
         XCTAssertTrue(fab.isHittable, "FAB must be hittable")
 
-        // Design: FAB (56pt) must be centered horizontally over the tab bar.
+        // Design: FAB sits bottom-trailing just above the tab bar and never covers a tab item
+        // (it used to float over the centre 動画 tab and swallow its taps).
         let screen = app.frame
-        XCTAssertEqual(fab.frame.midX, screen.midX, accuracy: 4, "FAB should be horizontally centered")
-        XCTAssertGreaterThan(fab.frame.minY, screen.height * 0.8, "FAB should sit at the bottom of the screen")
-
-        // Design: the feedback bubble (bottom-trailing overlay) must not overlap the FAB.
-        let feedback = app.buttons.allElementsBoundByIndex.first {
-            $0.frame.width <= 60 && $0.frame.maxX > screen.width - 8 - 60 && $0.frame.midY < fab.frame.minY && $0.frame.midY > screen.height * 0.75
+        XCTAssertGreaterThan(fab.frame.midX, screen.width * 0.7, "FAB should be at the trailing edge")
+        XCTAssertGreaterThan(fab.frame.minY, screen.height * 0.7, "FAB should sit near the bottom")
+        let tabBar = app.tabBars.firstMatch
+        XCTAssertTrue(tabBar.exists)
+        for tab in tabBar.buttons.allElementsBoundByIndex {
+            XCTAssertFalse(tab.frame.intersects(fab.frame), "FAB overlaps tab \(tab.label)")
         }
-        if let fb = feedback {
-            XCTAssertFalse(fb.frame.intersects(fab.frame), "Feedback bubble overlaps the FAB")
-        }
+        // The centre tab must be reachable.
+        let videos = tabBar.buttons.element(boundBy: 2)
+        XCTAssertTrue(videos.isHittable)
+        videos.tap()
+        XCTAssertTrue(videos.isSelected, "動画 tab did not select")
+        let feedback = app.buttons["feedbackButton"].firstMatch
+        if feedback.exists { XCTAssertFalse(feedback.frame.intersects(fab.frame)) }
         snap(app, "07_home_fab")
     }
 

@@ -68,6 +68,7 @@ struct AthletesTab: View {
                                         }
                                     }
                                 }
+                                .hapticButtons()
                                 .padding(.horizontal, 16)
                             } else {
                                 LazyVStack(spacing: 10) {
@@ -79,6 +80,7 @@ struct AthletesTab: View {
                                         }
                                     }
                                 }
+                                .hapticButtons()
                                 .padding(.horizontal, 16)
                             }
                         }
@@ -175,7 +177,6 @@ struct AthleteGridCard: View {
         .padding(.vertical, 14)
         .padding(.horizontal, 6)
         .glassCard()
-        .hapticOnTap()
     }
 }
 
@@ -235,7 +236,6 @@ struct AthleteListCard: View {
         }
         .padding(12)
         .glassCard(cornerRadius: 14)
-        .hapticOnTap()
     }
 }
 

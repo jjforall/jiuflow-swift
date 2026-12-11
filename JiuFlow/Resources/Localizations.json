@@ -72,8 +72,8 @@
     "pt": "%ld rounds"
   },
   "%ld通り": {
-    "en": "%ld options",
-    "pt": "%ld opções"
+    "en": "Options: %ld",
+    "pt": "Opções: %ld"
   },
   "%ld項目": {
     "en": "%ld items",
@@ -621,7 +621,7 @@
   },
   "まだロール記録がありません": {
     "en": "No roll logs yet",
-    "pt": "Nenhum registro de rolagem ainda"
+    "pt": "Nenhum sparring registrado ainda"
   },
   "まだ投稿がありません": {
     "en": "No posts yet",
@@ -2193,35 +2193,35 @@
   },
   "ロールの詳細": {
     "en": "Roll Details",
-    "pt": "Detalhes da Rola"
+    "pt": "Detalhes do sparring"
   },
   "ロールを変更": {
     "en": "Change Roll",
-    "pt": "Mudar Rola"
+    "pt": "Mudar função"
   },
   "ロールを記録": {
     "en": "Log Roll",
-    "pt": "Registrar Rola"
+    "pt": "Registrar sparring"
   },
   "ロールを記録する": {
     "en": "Log a Roll",
-    "pt": "Registrar uma Rola"
+    "pt": "Registrar um sparring"
   },
   "ロールタイマー": {
     "en": "Roll Timer",
-    "pt": "Temporizador de Rola"
+    "pt": "Timer de sparring"
   },
   "ロール数": {
     "en": "Roll Count",
-    "pt": "Contagem de Rolas"
+    "pt": "Sparrings"
   },
   "ロール記録": {
     "en": "Roll Log",
-    "pt": "Registro de Rola"
+    "pt": "Registro de sparring"
   },
   "ロール記録に「やられた技」を記録すると弱点が表示されます": {
     "en": "Log 'techniques you got caught in' in your Roll Log to see your weaknesses.",
-    "pt": "Registre as 'técnicas que você sofreu' no seu Registro de Rola para ver suas fraquezas."
+    "pt": "Registre as 'técnicas que você sofreu' no Registro de sparring para ver seus pontos fracos."
   },
   "ワンタップ記録": {
     "en": "One-tap Log",
@@ -2353,7 +2353,7 @@
   },
   "今日のラウンド": {
     "en": "Today's Round",
-    "pt": "Rola de hoje"
+    "pt": "Rounds de hoje"
   },
   "今日の体重": {
     "en": "Today's Weight",
@@ -3397,7 +3397,7 @@
   },
   "月5本": {
     "en": "5 rolls/month",
-    "pt": "5 rolas/mês"
+    "pt": "5 sparrings/mês"
   },
   "月曜": {
     "en": "Monday",
@@ -3801,7 +3801,7 @@
   },
   "紫帯以上は自分の弱点を把握して補強することが上達の鍵。ロール記録のデータから弱点を分析し、集中的にドリルしよう。AIコーチ機能で詳しい分析ができます。": {
     "en": "For Purple Belts and above, understanding and reinforcing your weaknesses is key to improvement. Analyze your weaknesses from your Roll Log data and drill them intensively. Detailed analysis is available with the AI Coach feature.",
-    "pt": "Para Faixas Roxas e acima, entender e reforçar suas fraquezas é a chave para o aprimoramento. Analise suas fraquezas a partir dos dados do seu Registro de Rola e faça Drills intensivos. Análises detalhadas estão disponíveis com o recurso de Treinador AI."
+    "pt": "Para Faixas Roxas e acima, entender e reforçar suas fraquezas é a chave para o aprimoramento. Analise suas fraquezas a partir dos dados do seu Registro de sparring e faça Drills intensivos. Análises detalhadas estão disponíveis com o recurso de Treinador AI."
   },
   "紫帯以上推奨。高度なテクニック。": {
     "en": "Recommended for Purple Belt and above. Advanced techniques.",
@@ -3893,7 +3893,7 @@
   },
   "練習日記やロール記録を付けると\nAIがあなたの弱点を分析し\nドリルメニューを提案します": {
     "en": "Keep a Practice Journal or Roll Log\nAI will analyze your weaknesses\nand suggest Drills.",
-    "pt": "Mantenha um Diário de treino ou Registro de Rola\nAI analisará suas fraquezas\ne sugerirá Drills."
+    "pt": "Mantenha um Diário de treino ou Registro de sparring\nAI analisará suas fraquezas\ne sugerirá Drills."
   },
   "練習時間": {
     "en": "Training Time",
@@ -3905,7 +3905,7 @@
   },
   "練習記録・ロール分析・AIコーチが\nあなたの弱点を見つけて\n今週やるべきドリルを提案。": {
     "en": "Practice logs, roll analysis and AI Coach\nfind your weak spots and\nsuggest this week's drills.",
-    "pt": "Registros de treino, análise de rolas e Coach de IA\nencontram seus pontos fracos e\nsugerem os drills da semana."
+    "pt": "Registros de treino, análise de sparrings e Coach de IA\nencontram seus pontos fracos e\nsugerem os drills da semana."
   },
   "習得テクニック": {
     "en": "Learned Techniques",
@@ -4777,5 +4777,53 @@
   "通報を送信できませんでした。時間をおいてもう一度お試しください。": {
     "en": "Couldn't send the report. Please try again later.",
     "pt": "Não foi possível enviar a denúncia. Tente novamente mais tarde."
+  },
+  "お問い合わせ": {
+    "en": "Contact us",
+    "pt": "Fale conosco"
+  },
+  "疲労困憊": {
+    "en": "Exhausted",
+    "pt": "Exausto"
+  },
+  "疲労中": {
+    "en": "Fatigued",
+    "pt": "Cansado"
+  },
+  "ニュートラル": {
+    "en": "Neutral",
+    "pt": "Neutro"
+  },
+  "好調": {
+    "en": "In form",
+    "pt": "Em forma"
+  },
+  "ピーク状態": {
+    "en": "Peak",
+    "pt": "No auge"
+  },
+  "休養必須 — オーバートレーニングに注意": {
+    "en": "Rest needed — watch for overtraining",
+    "pt": "Descanso necessário — cuidado com o excesso de treino"
+  },
+  "強度を落として回復を優先しよう": {
+    "en": "Lower the intensity and prioritise recovery",
+    "pt": "Reduza a intensidade e priorize a recuperação"
+  },
+  "バランス良好 — このペースで継続": {
+    "en": "Well balanced — keep this pace",
+    "pt": "Bem equilibrado — mantenha este ritmo"
+  },
+  "試合前週に最適なコンディション": {
+    "en": "Ideal condition for the week before a competition",
+    "pt": "Condição ideal para a semana antes do campeonato"
+  },
+  "ピーク！今が試合のベストタイミング": {
+    "en": "Peak! The best time to compete",
+    "pt": "No auge! Melhor momento para competir"
+  },
+  "AIおすすめプラン": {
+    "en": "AI Recommended Plans",
+    "pt": "Planos recomendados pela IA"
   }
 }

@@ -287,7 +287,7 @@ struct TechniqueGraphView: View {
                     .font(.headline)
                     .foregroundStyle(Color.jfTextPrimary)
                 Spacer()
-                Text("\(outEdges.count)通り")
+                Text(trf("%ld通り", outEdges.count))
                     .font(.caption.bold())
                     .foregroundStyle(Color.jfTextTertiary)
             }

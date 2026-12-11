@@ -9,7 +9,11 @@ class LanguageManager: ObservableObject {
     func t(_ ja: String, en: String, pt: String = "") -> String {
         switch current {
         case "en": return en
-        case "pt": return pt.isEmpty ? en : pt
+        case "pt":
+            if !pt.isEmpty { return pt }
+            // No inline pt: use the shared table before falling back to English.
+            let fromTable = L10n.t(ja, lang: "pt")
+            return fromTable != ja ? fromTable : en
         default: return ja
         }
     }

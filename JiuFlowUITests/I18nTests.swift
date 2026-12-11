@@ -19,7 +19,7 @@ final class I18nTests: XCTestCase {
 
     func testTabLabelsPortuguese() throws {
         let app = launchApp(LaunchConfig(language: "pt"))
-        // pt falls back to en when no pt string is given (LanguageManager.t).
+        // Tabs carry explicit Portuguese labels.
         for l in TabLabels.all("pt") {
             XCTAssertTrue(app.tabBars.buttons[l].exists, "PT tab '\(l)' missing")
         }

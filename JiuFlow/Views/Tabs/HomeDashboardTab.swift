@@ -221,6 +221,7 @@ struct HomeDashboardTab: View {
                 NavigationLink { AIRyozoView() } label: { actionBtn(tr("AI良蔵"), "brain.head.profile", .jfRed) }
                 NavigationLink { ToolsHubView() } label: { actionBtn(tr("ツール"), "timer", .orange) }
             }
+            .hapticButtons()
         }.padding(.horizontal, 16)
     }
 
@@ -231,6 +232,5 @@ struct HomeDashboardTab: View {
         }
         .frame(maxWidth: .infinity).padding(.vertical, 12)
         .background(color.opacity(0.08)).clipShape(RoundedRectangle(cornerRadius: 12))
-        .hapticOnTap()
     }
 }
