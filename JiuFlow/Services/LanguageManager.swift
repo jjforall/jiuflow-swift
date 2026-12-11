@@ -13,7 +13,10 @@ class LanguageManager: ObservableObject {
             if !pt.isEmpty { return pt }
             // No inline pt: use the shared table before falling back to English.
             let fromTable = L10n.t(ja, lang: "pt")
-            return fromTable != ja ? fromTable : en
+            if fromTable != ja { return fromTable }
+            // Callers sometimes pass tr(...) as `ja`, which is already Portuguese here.
+            let hasJapanese = ja.unicodeScalars.contains { (0x3040...0x30FF).contains($0.value) || (0x4E00...0x9FFF).contains($0.value) }
+            return hasJapanese ? en : ja
         default: return ja
         }
     }

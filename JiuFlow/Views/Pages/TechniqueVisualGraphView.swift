@@ -98,7 +98,7 @@ struct TechniqueVisualGraphView: View {
             }
         }
         .task {
-            if api.flowNodes.isEmpty { await api.loadTechniqueFlow() }
+            if api.flowNeedsLoad { await api.loadTechniqueFlow() }
         }
         .onChange(of: activePlan?.id) { _, _ in
             // Sync highlight path when parent changes the selected plan
@@ -316,7 +316,7 @@ struct TechniqueVisualGraphView: View {
             }
 
             // Video indicator (show 🎬 if node has a linked video)
-            if scale > 0.08, findVideo(node.video_url, title: node.video_title) != nil {
+            if scale > 0.08, findVideo(node.video_url, title: node.matchVideoTitle) != nil {
                 let vidIcon = Text("🎬").font(.system(size: max(5, r * 0.5)))
                 ctx.draw(ctx.resolve(vidIcon),
                          at: CGPoint(x: center.x - r * 0.7, y: center.y - r * 0.7),
@@ -419,7 +419,7 @@ struct TechniqueVisualGraphView: View {
             CategoryBadge(text: nodeTypeLabel(node.node_type), color: nodeColor(node.node_type))
 
             // Video link — prominent
-            if let video = findVideo(node.video_url, title: node.video_title) {
+            if let video = findVideo(node.video_url, title: node.matchVideoTitle) {
                 NavigationLink {
                     VideoDetailView(video: video, baseURL: api.baseURL)
                 } label: {
@@ -573,8 +573,8 @@ struct TechniqueVisualGraphView: View {
 
     /// Find videos whose title contains the node label (keyword match)
     private func matchingVideosByLabel(for node: FlowNode) -> [Video] {
-        guard let label = node.label, label.count >= 3 else { return [] }
-        let linked = findVideo(node.video_url, title: node.video_title)
+        guard let label = node.matchLabel, label.count >= 3 else { return [] }
+        let linked = findVideo(node.video_url, title: node.matchVideoTitle)
         return api.videos.filter { video in
             guard video.id != linked?.id else { return false }
             guard let title = video.title else { return false }

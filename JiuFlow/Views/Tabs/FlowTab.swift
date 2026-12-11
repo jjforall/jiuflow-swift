@@ -162,7 +162,7 @@ struct FlowTab: View {
                 planPickerSheet
             }
             .task {
-                if api.flowNodes.isEmpty { await api.loadTechniqueFlow() }
+                if api.flowNeedsLoad { await api.loadTechniqueFlow() }
                 if api.videos.isEmpty { await api.loadVideos() }
             }
         }
@@ -462,7 +462,7 @@ struct FlowTab: View {
             }
 
             // Video link (in-app) — match by ID, video_url, or title
-            let linkedVideo = findVideo(node.video_url, title: node.video_title)
+            let linkedVideo = findVideo(node.video_url, title: node.matchVideoTitle)
             if let video = linkedVideo {
                 NavigationLink {
                     VideoDetailView(video: video, baseURL: api.baseURL)
@@ -796,7 +796,7 @@ struct FlowTab: View {
     }
 
     private func matchingVideos(for node: FlowNode) -> [Video] {
-        guard let label = node.label, !label.isEmpty else { return [] }
+        guard let label = node.matchLabel, !label.isEmpty else { return [] }
         return api.videos.filter { video in
             guard let title = video.title else { return false }
             return title.localizedCaseInsensitiveContains(label) ||

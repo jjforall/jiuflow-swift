@@ -465,6 +465,13 @@ struct FlowNode: Codable, Identifiable {
     let video_url: String?
     let video_title: String?
     let tips: String?
+    /// Japanese originals, sent when the API returned a translation (?lang=en|pt).
+    /// Video matching uses these because video titles are Japanese.
+    var label_ja: String? = nil
+    var video_title_ja: String? = nil
+
+    var matchLabel: String? { label_ja ?? label }
+    var matchVideoTitle: String? { video_title_ja ?? video_title }
 }
 
 struct FlowEdge: Codable, Identifiable {
