@@ -24,7 +24,8 @@ struct LaunchConfig {
 enum TabLabels {
     static func all(_ lang: String) -> [String] {
         switch lang {
-        case "en", "pt": return ["Home", "Learn", "Videos", "Train", "My Page"]
+        case "en": return ["Home", "Learn", "Videos", "Train", "My Page"]
+        case "pt": return ["Início", "Aprender", "Vídeos", "Treino", "Perfil"]
         default:         return ["ホーム", "学ぶ", "動画", "練習", "マイページ"]
         }
     }

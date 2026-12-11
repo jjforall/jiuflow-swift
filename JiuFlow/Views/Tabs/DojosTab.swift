@@ -65,6 +65,7 @@ struct DojosTab: View {
                                     }
                                 }
                             }
+                            .hapticButtons()
                             .padding(.horizontal, 16)
                             .padding(.bottom, 20)
                         }
@@ -191,7 +192,6 @@ struct DojoCard: View {
         }
         .padding(12)
         .glassCard(cornerRadius: 14)
-        .hapticOnTap()
     }
 
     private var dojoPlaceholder: some View {

@@ -143,10 +143,26 @@ extension View {
     }
 
     /// ボタンタップ時に軽いハプティクスを追加してレスポンシブ感を向上
-    func hapticOnTap(_ style: UIImpactFeedbackGenerator.FeedbackStyle = .light) -> some View {
-        simultaneousGesture(TapGesture().onEnded {
-            UIImpactFeedbackGenerator(style: style).impactOccurred()
-        })
+    /// Haptic + press feedback for every NavigationLink / Button inside this view.
+    /// Implemented as a ButtonStyle on purpose: the old `simultaneousGesture(TapGesture())`
+    /// placed inside a link's label swallowed the tap on some iOS versions — the user felt
+    /// the haptic but the screen never changed (member report 2026-12-10).
+    func hapticButtons(_ style: UIImpactFeedbackGenerator.FeedbackStyle = .light) -> some View {
+        buttonStyle(HapticPressStyle(style: style))
+    }
+}
+
+struct HapticPressStyle: ButtonStyle {
+    var style: UIImpactFeedbackGenerator.FeedbackStyle = .light
+
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .opacity(configuration.isPressed ? 0.8 : 1)
+            .scaleEffect(configuration.isPressed ? 0.98 : 1)
+            .animation(.easeOut(duration: 0.12), value: configuration.isPressed)
+            .onChange(of: configuration.isPressed) { _, pressed in
+                if pressed { UIImpactFeedbackGenerator(style: style).impactOccurred() }
+            }
     }
 }
 

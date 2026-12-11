@@ -33,60 +33,42 @@ struct ContentView: View {
         ZStack(alignment: .bottom) {
             TabView(selection: $selectedTab) {
                 HomeDashboardTab()
-                    .fabClearance()
+                    .fabClearance { showQuickLog = true }
                     .tabItem {
-                        Label(lang.t("ホーム", en: "Home"), systemImage: "house.fill")
+                        Label(lang.t("ホーム", en: "Home", pt: "Início"), systemImage: "house.fill")
                     }
                     .tag(0)
 
                 LearnTab()
-                    .fabClearance()
+                    .fabClearance { showQuickLog = true }
                     .tabItem {
-                        Label(lang.t("学ぶ", en: "Learn"), systemImage: "book.fill")
+                        Label(lang.t("学ぶ", en: "Learn", pt: "Aprender"), systemImage: "book.fill")
                     }
                     .tag(1)
 
                 VideosTab(showContinueWatching: true)
-                    .fabClearance()
+                    .fabClearance { showQuickLog = true }
                     .tabItem {
-                        Label(lang.t("動画", en: "Videos"), systemImage: "play.rectangle.fill")
+                        Label(lang.t("動画", en: "Videos", pt: "Vídeos"), systemImage: "play.rectangle.fill")
                     }
                     .tag(2)
 
                 WearableTab()
-                    .fabClearance()
+                    .fabClearance { showQuickLog = true }
                     .tabItem {
-                        Label(lang.t("練習", en: "Train"), systemImage: "figure.martial.arts")
+                        Label(lang.t("練習", en: "Train", pt: "Treino"), systemImage: "figure.martial.arts")
                     }
                     .tag(3)
 
                 MyPageTab()
-                    .fabClearance()
+                    .fabClearance { showQuickLog = true }
                     .tabItem {
-                        Label(lang.t("マイページ", en: "My Page"), systemImage: "person.circle.fill")
+                        Label(lang.t("マイページ", en: "My Page", pt: "Perfil"), systemImage: "person.circle.fill")
                     }
                     .tag(4)
             }
             .tint(Color.jfRed)
 
-            // Floating center button
-            Button {
-                showQuickLog = true
-            } label: {
-                ZStack {
-                    Circle()
-                        .fill(LinearGradient(colors: [Color.jfRed, Color.jfRed.opacity(0.8)], startPoint: .topLeading, endPoint: .bottomTrailing))
-                        .frame(width: 56, height: 56)
-                        .shadow(color: Color.jfRed.opacity(0.4), radius: 8, y: 2)
-                    Image(systemName: "plus")
-                        .font(.title2.bold())
-                        .foregroundStyle(.white)
-                }
-            }
-            .hapticOnTap(.medium)
-            .accessibilityIdentifier("quickLogFab")
-            .accessibilityLabel(lang.t("記録する", en: "Log"))
-            .offset(y: -24)
         }
         .sheet(isPresented: $showQuickLog) {
             NavigationStack {
@@ -106,9 +88,37 @@ struct ContentView: View {
 }
 
 private extension View {
-    /// The floating "+" protrudes ~30pt above the tab bar; reserve that space so scroll content
-    /// (last card, chart labels) is never hidden behind it.
-    func fabClearance() -> some View {
-        safeAreaInset(edge: .bottom, spacing: 0) { Color.clear.frame(height: 32) }
+    /// The floating "+" sits bottom-trailing just above the tab bar (inside each tab, so the
+    /// tab bar's own safe area places it). It used to float over the centre of the tab bar,
+    /// covering the 動画 tab. Reserve space so the last card can scroll clear of it.
+    func fabClearance(action: @escaping () -> Void) -> some View {
+        safeAreaInset(edge: .bottom, spacing: 0) { Color.clear.frame(height: 72) }
+            .overlay(alignment: .bottomTrailing) {
+                QuickLogFab(action: action)
+                    .padding(.trailing, 18)
+                    .padding(.bottom, 12)
+            }
+    }
+}
+
+private struct QuickLogFab: View {
+    let action: () -> Void
+    @EnvironmentObject var lang: LanguageManager
+
+    var body: some View {
+        Button(action: action) {
+            ZStack {
+                Circle()
+                    .fill(LinearGradient(colors: [Color.jfRed, Color.jfRed.opacity(0.8)], startPoint: .topLeading, endPoint: .bottomTrailing))
+                    .frame(width: 56, height: 56)
+                    .shadow(color: Color.jfRed.opacity(0.4), radius: 8, y: 2)
+                Image(systemName: "plus")
+                    .font(.title2.bold())
+                    .foregroundStyle(.white)
+            }
+        }
+        .hapticButtons(.medium)
+        .accessibilityIdentifier("quickLogFab")
+        .accessibilityLabel(lang.t("記録する", en: "Log"))
     }
 }

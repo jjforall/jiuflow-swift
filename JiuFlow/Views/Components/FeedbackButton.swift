@@ -11,7 +11,7 @@ struct FeedbackButton: View {
         Button {
             showSheet = true
         } label: {
-            Image(systemName: "bubble.left.and.text.bubble")
+            Image(systemName: "text.bubble")
                 .font(.system(size: 15, weight: .semibold))
                 .foregroundStyle(Color.jfTextSecondary)
         }

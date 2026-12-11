@@ -43,6 +43,7 @@ struct ToolsHubView: View {
                     )
                 }
             }
+            .hapticButtons()
             .padding(16)
         }
         .background(Color.jfDarkBg)
@@ -77,7 +78,6 @@ struct ToolsHubView: View {
         }
         .padding(14)
         .glassCard()
-        .hapticOnTap()
     }
 }
 

@@ -308,7 +308,7 @@ struct WearableTab: View {
                 .clipShape(RoundedRectangle(cornerRadius: 16))
                 .shadow(color: isManualRound ? Color.jfRed.opacity(0.4) : Color.white.opacity(0.06), radius: 12)
             }
-            .hapticOnTap(.medium)
+            .hapticButtons(.medium)
             .animation(.spring(response: 0.3), value: isManualRound)
         }
         .sheet(isPresented: $showIntensityPicker) {
