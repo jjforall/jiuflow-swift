@@ -26,8 +26,11 @@ final class I18nTests: XCTestCase {
         snap(app, "21_home_pt")
     }
 
-    func testNoJapaneseLeaksInEnglishMode() throws {
-        let app = launchApp(LaunchConfig(language: "en"))
+    func testNoJapaneseLeaksInEnglishMode() throws { try runLeakScan(lang: "en") }
+    func testNoJapaneseLeaksInPortugueseMode() throws { try runLeakScan(lang: "pt") }
+
+    private func runLeakScan(lang: String) throws {
+        let app = launchApp(LaunchConfig(language: lang))
         var report: [String] = []
         var leaks = 0
 
@@ -41,36 +44,36 @@ final class I18nTests: XCTestCase {
         // Home
         _ = app.navigationBars["JiuFlow"].waitForExistence(timeout: 10)
         scan("Home")
-        snap(app, "22_en_home")
+        snap(app, "22_\(lang)_home")
 
         // Learn: 3 segments
-        tapTab(app, "Learn")
+        tapTab(app, TabLabels.learn(lang))
         let seg = app.segmentedControls.firstMatch
         _ = seg.waitForExistence(timeout: 5)
         scan("Learn/segment0")
-        snap(app, "23_en_learn")
+        snap(app, "23_\(lang)_learn")
         if seg.buttons.count == 3 {
             seg.buttons.element(boundBy: 1).tap(); sleep(1); scan("Learn/segment1")
             seg.buttons.element(boundBy: 2).tap(); sleep(1); scan("Learn/segment2")
         }
 
         // Train
-        tapTab(app, "Train"); sleep(1)
+        tapTab(app, TabLabels.train(lang)); sleep(1)
         scan("Train")
-        snap(app, "24_en_train")
+        snap(app, "24_\(lang)_train")
 
         // My Page
-        tapTab(app, "My Page"); sleep(1)
+        tapTab(app, TabLabels.mypage(lang)); sleep(1)
         scan("My Page")
-        snap(app, "25_en_mypage")
+        snap(app, "25_\(lang)_mypage")
 
         // Quick log sheet
         app.buttons["quickLogFab"].tap(); sleep(1)
         scan("QuickLog sheet")
-        snap(app, "26_en_quicklog")
+        snap(app, "26_\(lang)_quicklog")
 
-        attachText(report.joined(separator: "\n"), name: "i18n_leaks_en.md")
-        XCTAssertEqual(leaks, 0, "\(leaks) Japanese strings visible in English mode — see attachment i18n_leaks_en.md")
+        attachText(report.joined(separator: "\n"), name: "i18n_leaks_\(lang).md")
+        XCTAssertEqual(leaks, 0, "\(leaks) Japanese strings visible in \(lang) mode — see attachment i18n_leaks_\(lang).md")
     }
 
     func testLanguageSwitchFromMyPageOrSettingsIsReachable() throws {
