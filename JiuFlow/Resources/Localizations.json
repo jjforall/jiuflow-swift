@@ -4825,5 +4825,629 @@
   "AIおすすめプラン": {
     "en": "AI Recommended Plans",
     "pt": "Planos recomendados pela IA"
+  },
+  "ホーム": {
+    "en": "Home",
+    "pt": "Início"
+  },
+  "柔術が、もっとうまくなる": {
+    "en": "Level up your Jiu-Jitsu",
+    "pt": "Evolua no seu Jiu-Jitsu"
+  },
+  "今日もマットの上で成長しよう": {
+    "en": "Get better on the mats today",
+    "pt": "Evolua no tatame hoje"
+  },
+  "道場を探す": {
+    "en": "Find Dojo",
+    "pt": "Encontrar academia"
+  },
+  "大会情報": {
+    "en": "Tournaments",
+    "pt": "Campeonatos"
+  },
+  "直近の大会": {
+    "en": "Upcoming Tournaments",
+    "pt": "Próximos campeonatos"
+  },
+  "最新ニュース": {
+    "en": "Latest News",
+    "pt": "Últimas notícias"
+  },
+  "新着動画": {
+    "en": "Latest Videos",
+    "pt": "Vídeos recentes"
+  },
+  "戦略テンプレ": {
+    "en": "Strategy",
+    "pt": "Estratégia"
+  },
+  "帯別カリキュラム": {
+    "en": "Belt curriculum",
+    "pt": "Currículo por faixa"
+  },
+  "コース": {
+    "en": "Courses",
+    "pt": "Cursos"
+  },
+  "デイリー＆ソーシャル": {
+    "en": "Daily & Social",
+    "pt": "Diário e social"
+  },
+  "デイリードリル": {
+    "en": "Daily Drill",
+    "pt": "Drill do dia"
+  },
+  "今日のテクニック": {
+    "en": "Today's technique",
+    "pt": "Técnica do dia"
+  },
+  "コミュニティフィード": {
+    "en": "Community Feed",
+    "pt": "Feed da comunidade"
+  },
+  "みんなの活動": {
+    "en": "Activity",
+    "pt": "Atividade"
+  },
+  "AI分析": {
+    "en": "AI Roll Analysis",
+    "pt": "Análise de treino com IA"
+  },
+  "スパーリング解析": {
+    "en": "Analyze rolls",
+    "pt": "Analisar sparrings"
+  },
+  "オンライン授業": {
+    "en": "Online lessons",
+    "pt": "Aulas online"
+  },
+  "アスリート": {
+    "en": "Profiles",
+    "pt": "Perfis"
+  },
+  "ニュース": {
+    "en": "News",
+    "pt": "Notícias"
+  },
+  "最新情報": {
+    "en": "Latest",
+    "pt": "Novidades"
+  },
+  "記事": {
+    "en": "Articles",
+    "pt": "Artigos"
+  },
+  "情報": {
+    "en": "Info",
+    "pt": "Info"
+  },
+  "最新の大会": {
+    "en": "Schedule",
+    "pt": "Calendário"
+  },
+  "道場予約": {
+    "en": "Reserve",
+    "pt": "Reservar"
+  },
+  "大会会場": {
+    "en": "Locations",
+    "pt": "Locais"
+  },
+  "初心者〜上級": {
+    "en": "All levels",
+    "pt": "Todos os níveis"
+  },
+  "会員証": {
+    "en": "Member Card",
+    "pt": "Carteirinha"
+  },
+  "ランキング": {
+    "en": "Rankings",
+    "pt": "Ranking"
+  },
+  "ポイント順位": {
+    "en": "Points",
+    "pt": "Pontos"
+  },
+  "公式ショップ": {
+    "en": "Official Shop",
+    "pt": "Loja oficial"
+  },
+  "道衣・グッズ": {
+    "en": "Gi & Goods",
+    "pt": "Kimonos e produtos"
+  },
+  "ライブ配信": {
+    "en": "Live Streams",
+    "pt": "Transmissões ao vivo"
+  },
+  "大会中継": {
+    "en": "Tournament",
+    "pt": "Campeonato"
+  },
+  "機能ガイド": {
+    "en": "Feature Guide",
+    "pt": "Guia de recursos"
+  },
+  "ミッション": {
+    "en": "Mission",
+    "pt": "Missão"
+  },
+  "師弟関係ツリー": {
+    "en": "Master-student",
+    "pt": "Mestre e aluno"
+  },
+  "探す": {
+    "en": "Discover",
+    "pt": "Descobrir"
+  },
+  "全237テクニックの繋がりを可視化": {
+    "en": "Visualize 237+ technique connections",
+    "pt": "Veja as conexões de 237+ técnicas"
+  },
+  "ゲームプランを作る": {
+    "en": "Build Game Plan",
+    "pt": "Montar game plan"
+  },
+  "JiuFlowメソッド等のテンプレートから自分の戦略を設計": {
+    "en": "Design your strategy from templates",
+    "pt": "Monte sua estratégia a partir de modelos"
+  },
+  "AI良蔵に聞く": {
+    "en": "Ask AI Ryozo",
+    "pt": "Pergunte ao AI Ryozo"
+  },
+  "テクニック・戦略・練習メニューなんでも相談": {
+    "en": "Get advice on techniques, strategy & training",
+    "pt": "Dicas de técnica, estratégia e treino"
+  },
+  "マイページ": {
+    "en": "My Page",
+    "pt": "Meu perfil"
+  },
+  "ゲストモードで閲覧": {
+    "en": "Browse as Guest",
+    "pt": "Navegar como visitante"
+  },
+  "言語": {
+    "en": "Language",
+    "pt": "Idioma"
+  },
+  "1,000+ 柔術家が利用中": {
+    "en": "1,000+ grapplers using JiuFlow",
+    "pt": "1.000+ praticantes usando o JiuFlow"
+  },
+  "ゲストモード": {
+    "en": "Guest Mode",
+    "pt": "Modo visitante"
+  },
+  "アプリの主要機能を試すことができます": {
+    "en": "Preview the app features",
+    "pt": "Conheça os recursos do app"
+  },
+  "テクニック動画": {
+    "en": "Technique Videos",
+    "pt": "Vídeos de técnicas"
+  },
+  "様々なテクニックを学習": {
+    "en": "Learn various techniques",
+    "pt": "Aprenda diversas técnicas"
+  },
+  "道場検索": {
+    "en": "Find Dojos",
+    "pt": "Buscar academias"
+  },
+  "近くの道場を探す": {
+    "en": "Find nearby dojos",
+    "pt": "Encontre academias próximas"
+  },
+  "最新の柔術ニュース": {
+    "en": "Latest BJJ news",
+    "pt": "Últimas notícias de BJJ"
+  },
+  "ログインして全機能を使う": {
+    "en": "Log in for all features",
+    "pt": "Entre para usar todos os recursos"
+  },
+  "ゲストモードを終了": {
+    "en": "Exit Guest Mode",
+    "pt": "Sair do modo visitante"
+  },
+  "SJJJF / 競技": {
+    "en": "SJJJF / Competition",
+    "pt": "SJJJF / Competição"
+  },
+  "大会一覧": {
+    "en": "Tournaments",
+    "pt": "Campeonatos"
+  },
+  "主催者パネル": {
+    "en": "Organizer Panel",
+    "pt": "Painel do organizador"
+  },
+  "弱点分析からの推薦": {
+    "en": "Weakness-Based Recommendation",
+    "pt": "Recomendação pelos pontos fracos"
+  },
+  "今後の大会": {
+    "en": "Upcoming",
+    "pt": "Próximos"
+  },
+  "大会データベース": {
+    "en": "Database",
+    "pt": "Banco de dados"
+  },
+  "大会を検索": {
+    "en": "Search tournaments",
+    "pt": "Buscar campeonatos"
+  },
+  "該当する大会がありません": {
+    "en": "No tournaments found",
+    "pt": "Nenhum campeonato encontrado"
+  },
+  "検索条件やフィルターを変更してください": {
+    "en": "Try changing your search or filter",
+    "pt": "Tente mudar a busca ou o filtro"
+  },
+  "フィルターをリセット": {
+    "en": "Reset filter",
+    "pt": "Limpar filtro"
+  },
+  "大会データを読み込み中...": {
+    "en": "Loading tournament data...",
+    "pt": "Carregando campeonatos..."
+  },
+  "エントリーする": {
+    "en": "Register",
+    "pt": "Inscrever-se"
+  },
+  "ブラケット": {
+    "en": "Bracket",
+    "pt": "Chaves"
+  },
+  "日程": {
+    "en": "Date",
+    "pt": "Data"
+  },
+  "開催地": {
+    "en": "Location",
+    "pt": "Local"
+  },
+  "主催": {
+    "en": "Organizer",
+    "pt": "Organizador"
+  },
+  "会場": {
+    "en": "Venue",
+    "pt": "Ginásio"
+  },
+  "参加費": {
+    "en": "Entry Fee",
+    "pt": "Taxa de inscrição"
+  },
+  "部門": {
+    "en": "divisions",
+    "pt": "categorias"
+  },
+  "アカウントを削除": {
+    "en": "Delete Account",
+    "pt": "Excluir conta"
+  },
+  "アカウントを削除しますか？": {
+    "en": "Delete your account?",
+    "pt": "Excluir sua conta?"
+  },
+  "完全に削除する": {
+    "en": "Delete Permanently",
+    "pt": "Excluir definitivamente"
+  },
+  "主催大会なし": {
+    "en": "No organizer tournaments",
+    "pt": "Nenhum campeonato organizado"
+  },
+  "主催者権限を取得するには管理者にお問い合わせください": {
+    "en": "Contact admin to obtain organizer access",
+    "pt": "Fale com o admin para obter acesso de organizador"
+  },
+  "主催者管理": {
+    "en": "Organizer",
+    "pt": "Organizador"
+  },
+  "主催者権限が必要です": {
+    "en": "Organizer access required",
+    "pt": "Acesso de organizador necessário"
+  },
+  "エントリー": {
+    "en": "Entries",
+    "pt": "Inscrições"
+  },
+  "チェックイン": {
+    "en": "Check-in",
+    "pt": "Check-in"
+  },
+  "結果入力": {
+    "en": "Results",
+    "pt": "Resultados"
+  },
+  "名前・道場で検索": {
+    "en": "Search name / dojo",
+    "pt": "Buscar nome / academia"
+  },
+  "全帯": {
+    "en": "All",
+    "pt": "Todas"
+  },
+  "白": {
+    "en": "White",
+    "pt": "Branca"
+  },
+  "青": {
+    "en": "Blue",
+    "pt": "Azul"
+  },
+  "紫": {
+    "en": "Purple",
+    "pt": "Roxa"
+  },
+  "茶": {
+    "en": "Brown",
+    "pt": "Marrom"
+  },
+  "黒": {
+    "en": "Black",
+    "pt": "Preta"
+  },
+  "結果を保存しました": {
+    "en": "Results saved",
+    "pt": "Resultados salvos"
+  },
+  "保存に失敗しました": {
+    "en": "Save failed",
+    "pt": "Falha ao salvar"
+  },
+  "例: 試合開始のお知らせ": {
+    "en": "e.g. Match Starting Soon",
+    "pt": "Ex.: Luta começando em breve"
+  },
+  "例: マット2番に集合してください": {
+    "en": "e.g. Please go to mat 2",
+    "pt": "Ex.: Dirija-se ao tatame 2"
+  },
+  "クイックテンプレート": {
+    "en": "Quick Templates",
+    "pt": "Modelos rápidos"
+  },
+  "送信完了": {
+    "en": "Sent",
+    "pt": "Enviado"
+  },
+  "全選手に送信": {
+    "en": "Send to All Athletes",
+    "pt": "Enviar a todos os atletas"
+  },
+  "プッシュ通知送信": {
+    "en": "Send Notification",
+    "pt": "Enviar notificação"
+  },
+  "自分だけのゲームプランを組み立てよう": {
+    "en": "Build your own game plan",
+    "pt": "Monte seu próprio game plan"
+  },
+  "スタートから順に次のステップを選んでいきます": {
+    "en": "Select next steps from the start position",
+    "pt": "Escolha os próximos passos a partir da posição inicial"
+  },
+  "次のステップを選ぶ": {
+    "en": "Choose next step",
+    "pt": "Escolher próximo passo"
+  },
+  "ゴール！ここがフィニッシュです": {
+    "en": "Goal! This is the finish",
+    "pt": "Objetivo! Aqui é a finalização"
+  },
+  "保存する": {
+    "en": "Save Plan",
+    "pt": "Salvar plano"
+  },
+  "試合前カード": {
+    "en": "Pre-match Card",
+    "pt": "Cartão pré-luta"
+  },
+  "リセット": {
+    "en": "Reset",
+    "pt": "Redefinir"
+  },
+  "保存したプラン": {
+    "en": "Saved Plans",
+    "pt": "Planos salvos"
+  },
+  "ゲームプランを保存": {
+    "en": "Save Game Plan",
+    "pt": "Salvar game plan"
+  },
+  "プラン名を入力": {
+    "en": "Enter plan name",
+    "pt": "Nome do plano"
+  },
+  "試合前にこのカードを見返そう！": {
+    "en": "Review this card before your match!",
+    "pt": "Revise este cartão antes da luta!"
+  },
+  "学ぶ": {
+    "en": "Learn",
+    "pt": "Aprender"
+  },
+  "237テクニックの流れを可視化": {
+    "en": "Visualize 237 technique connections",
+    "pt": "Veja as conexões de 237 técnicas"
+  },
+  "テンプレートから自分の戦略を設計": {
+    "en": "Design your strategy from templates",
+    "pt": "Monte sua estratégia a partir de modelos"
+  },
+  "世界チャンピオン良蔵監修": {
+    "en": "Supervised by world champion Ryozo",
+    "pt": "Supervisão do campeão mundial Ryozo"
+  },
+  "テクニックの質問にAIが回答": {
+    "en": "AI answers your technique questions",
+    "pt": "A IA responde suas dúvidas técnicas"
+  },
+  "タイプ・気分・強度・技を記録": {
+    "en": "Log type, mood, intensity & techniques",
+    "pt": "Registre tipo, humor, intensidade e técnicas"
+  },
+  "パートナー・勝敗・防御を分析": {
+    "en": "Analyze partners, results & defense",
+    "pt": "Analise parceiros, resultados e defesa"
+  },
+  "試合結果と反省を残す": {
+    "en": "Record match results and reflections",
+    "pt": "Registre resultados e reflexões das lutas"
+  },
+  "観た動画の気づきを保存": {
+    "en": "Save notes from videos you watched",
+    "pt": "Salve notas dos vídeos assistidos"
+  },
+  "弱点分析→今週のドリル提案": {
+    "en": "Weakness analysis & drill suggestions",
+    "pt": "Análise de pontos fracos e sugestão de drills"
+  },
+  "勝率メーター": {
+    "en": "Win Rate Meter",
+    "pt": "Medidor de vitórias"
+  },
+  "ロールの勝率を可視化": {
+    "en": "Visualize your roll win rate",
+    "pt": "Veja sua taxa de vitória nos treinos"
+  },
+  "ストリーク": {
+    "en": "Streak",
+    "pt": "Sequência"
+  },
+  "練習継続日数トラッキング": {
+    "en": "Track your practice streak",
+    "pt": "Acompanhe sua sequência de treinos"
+  },
+  "階級管理とカウントダウン": {
+    "en": "Weight class management & countdown",
+    "pt": "Controle de categoria de peso e contagem regressiva"
+  },
+  "全国28道場": {
+    "en": "28 dojos nationwide",
+    "pt": "28 academias no Japão"
+  },
+  "3道場でアプリ内予約": {
+    "en": "In-app booking at 3 dojos",
+    "pt": "Reserva no app em 3 academias"
+  },
+  "国内外162大会": {
+    "en": "162 tournaments worldwide",
+    "pt": "162 campeonatos no mundo"
+  },
+  "柔術仲間と交流": {
+    "en": "Connect with fellow grapplers",
+    "pt": "Conecte-se com outros praticantes"
+  },
+  "選手図鑑": {
+    "en": "Athletes",
+    "pt": "Atletas"
+  },
+  "58名の系統図付き": {
+    "en": "58 athletes with lineage",
+    "pt": "58 atletas com linhagem"
+  },
+  "なんでも相談": {
+    "en": "Ask anything about BJJ",
+    "pt": "Pergunte qualquer coisa sobre BJJ"
+  },
+  "最短で勝てる柔術のすべてがここに": {
+    "en": "Everything you need to win at BJJ",
+    "pt": "Tudo o que você precisa para vencer no BJJ"
+  },
+  "機能一覧": {
+    "en": "Features",
+    "pt": "Recursos"
+  },
+  "エントリーがまだありません": {
+    "en": "No entries yet",
+    "pt": "Ainda sem inscrições"
+  },
+  "エントリー受付後にブラケットが表示されます": {
+    "en": "Bracket will appear after entries open",
+    "pt": "As chaves aparecem após a abertura das inscrições"
+  },
+  "データを取得できませんでした": {
+    "en": "Could not load bracket data",
+    "pt": "Não foi possível carregar as chaves"
+  },
+  "決勝": {
+    "en": "Final",
+    "pt": "Final"
+  },
+  "準決勝": {
+    "en": "Semi",
+    "pt": "Semi"
+  },
+  "準々決勝": {
+    "en": "QF",
+    "pt": "Quartas"
+  },
+  "選手なし": {
+    "en": "No athletes",
+    "pt": "Sem atletas"
+  },
+  "テンプレート": {
+    "en": "Templates",
+    "pt": "Modelos"
+  },
+  "自分で作る": {
+    "en": "Build",
+    "pt": "Montar"
+  },
+  "AIゲームプラン生成": {
+    "en": "AI Game Plan Generator",
+    "pt": "Gerador de game plan com IA"
+  },
+  "得意な技やポジションを入力すると\nAIがあなた専用のゲームプランを作成します": {
+    "en": "Enter your favorite techniques and positions,\nand AI will create a custom game plan for you",
+    "pt": "Informe suas técnicas e posições favoritas,\ne a IA criará um game plan personalizado"
+  },
+  "例文から選ぶ": {
+    "en": "Quick presets",
+    "pt": "Exemplos rápidos"
+  },
+  "あなたの得意技・好きなポジション": {
+    "en": "Your favorite techniques & positions",
+    "pt": "Suas técnicas e posições favoritas"
+  },
+  "ゲームプランを生成": {
+    "en": "Generate Game Plan",
+    "pt": "Gerar game plan"
+  },
+  "AIが考え中...": {
+    "en": "AI is thinking...",
+    "pt": "A IA está pensando..."
+  },
+  "原則": {
+    "en": "Principles",
+    "pt": "Princípios"
+  },
+  "サブミッション・スイープ": {
+    "en": "Submissions & Sweeps",
+    "pt": "Finalizações e raspagens"
+  },
+  "トランジション": {
+    "en": "Transitions",
+    "pt": "Transições"
+  },
+  "防御の注意点": {
+    "en": "Defense Notes",
+    "pt": "Pontos de defesa"
+  },
+  "使わないテクニック": {
+    "en": "Unused Techniques",
+    "pt": "Técnicas não usadas"
   }
 }

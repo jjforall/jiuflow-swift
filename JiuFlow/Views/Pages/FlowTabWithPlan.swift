@@ -119,7 +119,7 @@ struct FlowTabWithPlan: View {
             currentNodeId = plan.nodeIds.first ?? "start"
         }
         .task {
-            if api.flowNodes.isEmpty { await api.loadTechniqueFlow() }
+            if api.flowNeedsLoad { await api.loadTechniqueFlow() }
         }
     }
 

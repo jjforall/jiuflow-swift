@@ -222,13 +222,19 @@ class APIService: ObservableObject {
         isLoading = false
     }
 
+    /// Language the current flowNodes were fetched in (labels are translated server-side).
+    private(set) var flowNodesLang: String?
+    var flowNeedsLoad: Bool { flowNodes.isEmpty || flowNodesLang != L10n.language }
+
     func loadTechniqueFlow() async {
         isLoading = true
         error = nil
         do {
-            let result = try await fetch("/api/v1/technique-flow", as: TechniqueFlowResponse.self)
+            let lang = L10n.language
+            let result = try await fetch("/api/v1/technique-flow?lang=\(lang)", as: TechniqueFlowResponse.self)
             flowNodes = result.nodes
             flowEdges = result.edges
+            flowNodesLang = lang
         } catch {
             self.error = "フローの読み込みに失敗しました"
             print("TechniqueFlow error: \(error)")
