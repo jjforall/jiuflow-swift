@@ -464,7 +464,7 @@ struct VideoFeedCard: View {
                                 .foregroundStyle(Color.jfTextTertiary)
                         }
                         if let rel = video.relativeDate {
-                            Text("・\(rel)")
+                            Text((L10n.language == "ja" ? "・" : "· ") + rel)
                                 .font(.caption)
                                 .foregroundStyle(Color.jfTextTertiary)
                         }
